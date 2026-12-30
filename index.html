@@ -70,8 +70,8 @@ h2{font-size:clamp(30px,5.3vw,58px);margin-bottom:20px;max-width:16ch;text-wrap:
 .card h3{font-family:var(--head);font-weight:800;font-size:clamp(20px,2.6vw,27px);letter-spacing:-.01em;margin-bottom:10px}
 .card p{color:var(--muted);font-size:15px}
 .card .big{font-family:var(--head);font-weight:900;color:var(--teal);font-size:clamp(28px,4.6vw,46px);letter-spacing:-.03em;margin:6px 0 4px;line-height:1}
-.invstack{grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:820px){.invstack{grid-template-columns:1fr}}
+.invstack{grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px}
+@media(max-width:560px){.invstack{grid-template-columns:1fr}}
 .invcard{justify-content:flex-start}
 .card .invtext{font-size:clamp(20px,2.2vw,30px);line-height:1.4;color:#eef4f7;font-weight:400;letter-spacing:-.01em;margin:0;text-wrap:balance}
 .card .invtext .fig{white-space:nowrap}
@@ -343,7 +343,8 @@ footer{text-align:center;padding:48px 40px;color:var(--muted);font-size:12.5px;p
     <h2 class="rv d1">The raises that defined the year.</h2>
     <div class="cards invstack">
       <div class="card invcard rv d1"><p class="invtext"><b>fal</b> raised <span class="fig">$1.65B</span> at a <span class="fig">$16B</span> valuation.</p><a class="invlink" href="https://www.linkedin.com/feed/update/urn:li:activity:7523813288338726912" target="_blank" rel="noopener"><span>Read the news ↗</span></a></div>
-      <div class="card invcard rv d2"><p class="invtext"><b>Dataroid</b> closed a <span class="fig">$6.6M</span> pre-Series A.</p><a class="invlink" href="https://www.linkedin.com/feed/update/urn:li:activity:7416844228888059905" target="_blank" rel="noopener"><span>Read the news ↗</span></a></div>
+      <div class="card invcard rv d2"><p class="invtext"><b>Hilbert</b> raised a <span class="fig">$28M</span> Series A led by a16z.</p><a class="invlink" href="https://swipeline.co/ozel-haber-turk-kuruculara-sahip-abd-merkezli-hilbert-28-milyon-dolar-yatirim-aldi/" target="_blank" rel="noopener"><span>Read the news ↗</span></a></div>
+      <div class="card invcard rv d3"><p class="invtext"><b>Dataroid</b> closed a <span class="fig">$6.6M</span> pre-Series A.</p><a class="invlink" href="https://www.linkedin.com/feed/update/urn:li:activity:7416844228888059905" target="_blank" rel="noopener"><span>Read the news ↗</span></a></div>
     </div>
   </section>
 
